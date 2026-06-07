@@ -1,0 +1,78 @@
+[0m15:19:06.736368 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E7180AF60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E71450830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E70B5DF40>]}
+
+
+============================== 15:19:06.740393 | 5d2e5354-5d75-4623-b23f-8572e163b4a7 ==============================
+[0m15:19:06.740393 [info ] [MainThread]: Running with dbt=1.11.8
+[0m15:19:06.740393 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\atulb\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init dbt_tutorial_new', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:19:06.759039 [debug] [MainThread]: Starter project path: C:\Users\atulb\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m15:19:06.784457 [info ] [MainThread]: 
+Your new dbt project "dbt_tutorial_new" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:19:06.785101 [info ] [MainThread]: Setting up your profile.
+[0m15:19:13.283034 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:19:13.283034 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:19:13.283034 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:20:23.752117 [info ] [MainThread]: Profile dbt_tutorial_new written to C:\Users\atulb\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:20:23.759490 [debug] [MainThread]: Command `dbt init` succeeded at 15:20:23.759490 after 77.16 seconds
+[0m15:20:23.760503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E7180AF60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E7FE705C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E15491AC0>]}
+[0m15:20:23.760503 [debug] [MainThread]: Flushing usage events
+[0m15:20:25.257435 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:20:31.494301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022872CA6BA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022875430FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000228754325D0>]}
+
+
+============================== 15:20:31.497222 | 6f0f6408-0d62-4947-b7e2-3630e805267a ==============================
+[0m15:20:31.497222 [info ] [MainThread]: Running with dbt=1.11.8
+[0m15:20:31.497222 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\atulb\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:20:31.509396 [info ] [MainThread]: dbt version: 1.11.8
+[0m15:20:31.509396 [info ] [MainThread]: python version: 3.12.9
+[0m15:20:31.509396 [info ] [MainThread]: python path: C:\Users\atulb\AppData\Local\Programs\Python\Python312\python.exe
+[0m15:20:31.513297 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:20:32.194922 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:20:32.200581 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:20:32.200581 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:20:32.717788 [info ] [MainThread]: Using profiles dir at C:\Users\atulb\.dbt
+[0m15:20:32.721709 [info ] [MainThread]: Using profiles.yml file at C:\Users\atulb\.dbt\profiles.yml
+[0m15:20:32.721709 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\atulb\OneDrive\Desktop\Learning_document_dbt\dbt_leaning\dbt_project.yml
+[0m15:20:32.722924 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m15:20:32.722924 [debug] [MainThread]: Command `dbt debug` failed at 15:20:32.722924 after 1.35 seconds
+[0m15:20:32.722924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022875CF5BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022819659160>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022818FE6000>]}
+[0m15:20:32.722924 [debug] [MainThread]: Flushing usage events
+[0m15:20:34.248134 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:33:21.050168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002761BEA8170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002761BE5D6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002761BE5E9C0>]}
+
+
+============================== 15:33:21.053163 | 8362aedf-7b13-4d8f-a7fe-3314b8e272d4 ==============================
+[0m15:33:21.053163 [info ] [MainThread]: Running with dbt=1.11.8
+[0m15:33:21.053807 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\atulb\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:33:21.062824 [info ] [MainThread]: dbt version: 1.11.8
+[0m15:33:21.063823 [info ] [MainThread]: python version: 3.12.9
+[0m15:33:21.063823 [info ] [MainThread]: python path: C:\Users\atulb\AppData\Local\Programs\Python\Python312\python.exe
+[0m15:33:21.063823 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:33:21.660459 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:33:21.660459 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:33:21.660459 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:33:22.108961 [info ] [MainThread]: Using profiles dir at C:\Users\atulb\.dbt
+[0m15:33:22.109973 [info ] [MainThread]: Using profiles.yml file at C:\Users\atulb\.dbt\profiles.yml
+[0m15:33:22.109973 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\atulb\OneDrive\Desktop\Learning_document_dbt\dbt_leaning\dbt_project.yml
+[0m15:33:22.110958 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m15:33:22.110958 [debug] [MainThread]: Command `dbt debug` failed at 15:33:22.110958 after 1.26 seconds
+[0m15:33:22.110958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002761B349490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002763F74E330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002763F1063C0>]}
+[0m15:33:22.111959 [debug] [MainThread]: Flushing usage events
+[0m15:33:24.085052 [debug] [MainThread]: An error was encountered while trying to flush usage events
